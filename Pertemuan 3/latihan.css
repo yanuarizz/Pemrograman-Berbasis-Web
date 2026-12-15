@@ -1,0 +1,23 @@
+h1{
+    color:aqua;
+    font-family: 'Alfa Slab One', cursive;
+}
+p{
+    color:green;
+}
+.container div{
+    display: inline-block;
+    width: 30%;
+    background-color: yellow;
+    border: solid 2px black;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+    font-family: 'Anta', sans-serif;
+}
+.container .box1 .box2{
+    color: black;
+}
+.container .box3{
+    color: rgb(208, 17, 17);
+}
